@@ -5,6 +5,8 @@ import Quickshell.Hyprland
 
 import "./widgets"
 
+import "root:/soundPannel"
+
 // helpfull config reference
 // https://github.com/AhmedSaadi0/NibrasShell/tree/quickshell/config/quickshell/bars
 
@@ -38,6 +40,7 @@ PanelWindow {
         anchors.horizontalCenter: parent.horizontalCenter
     }
 
+    SoundPannel {}
     // Use the wlroots specific layer property to ensure it displays over
     // fullscreen windows.
     // WlrLayershell.layer: WlrLayer.Overlay
